@@ -1,0 +1,134 @@
+.app-shell {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.panel {
+  width: min(720px, 100%);
+  border-radius: 28px;
+  padding: 32px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(246, 250, 245, 0.92));
+  border: 1px solid var(--border-soft);
+  box-shadow: 0 24px 60px rgba(44, 102, 77, 0.14);
+  backdrop-filter: blur(10px);
+}
+
+.landing-panel {
+  text-align: center;
+}
+
+.panel-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.intro {
+  max-width: 32rem;
+  margin: 0 auto 24px;
+  font-size: 1.05rem;
+}
+
+.primary-button,
+.secondary-button {
+  appearance: none;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+  padding: 0.95rem 1.5rem;
+  cursor: pointer;
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease,
+    background-color 160ms ease;
+}
+
+.primary-button {
+  color: #fffdf6;
+  background: linear-gradient(135deg, var(--accent), var(--accent-deep));
+  box-shadow: 0 14px 32px rgba(46, 132, 88, 0.26);
+}
+
+.secondary-button {
+  color: var(--accent-deep);
+  background: rgba(70, 168, 110, 0.12);
+}
+
+.primary-button:hover,
+.secondary-button:hover {
+  transform: translateY(-1px);
+}
+
+.primary-button:focus-visible,
+.secondary-button:focus-visible {
+  outline: 3px solid rgba(70, 168, 110, 0.28);
+  outline-offset: 3px;
+}
+
+.details-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.74);
+}
+
+.details-table th,
+.details-table td {
+  text-align: left;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border-soft);
+  font-size: 1rem;
+}
+
+.details-table th {
+  width: 34%;
+  color: var(--heading);
+  font-weight: 700;
+  background: rgba(70, 168, 110, 0.08);
+}
+
+.details-table tr:last-child th,
+.details-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.green-text {
+  color: var(--green-text);
+  font-weight: 800;
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 16px;
+  }
+
+  .panel {
+    padding: 24px 18px;
+    border-radius: 22px;
+  }
+
+  .panel-header {
+    flex-direction: column;
+  }
+
+  .details-table th,
+  .details-table td {
+    padding: 14px 16px;
+  }
+}
